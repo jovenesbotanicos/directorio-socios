@@ -1243,18 +1243,18 @@
     "afiliacion": "Tragsatec",
     "categoria": "Profesional",
     "intereses_list": [
-      "Conservación",
-      "Corología",
+      "Biología de la Conservación",
+      "Biogeografía",
       "Vegetación",
       "Etnobotánica"
     ],
     "intereses_key": [
-      "conservacion",
-      "corologia",
+      "biologia de la conservacion",
+      "biogeografia",
       "vegetacion",
       "etnobotanica"
     ],
     "enlace": "",
-    "fotoGit": null
+    "fotoGit": "fotos/id-8634bd8f3152e13e.jpg"
   }
 ]
