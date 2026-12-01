@@ -1235,5 +1235,26 @@
     ],
     "enlace": "",
     "fotoGit": null
+  },
+  {
+    "display_name": "Heiko Hentschel",
+    "nombre": "Heiko Hentschel",
+    "formacion": "Master en Biodiversidad (UAM)",
+    "afiliacion": "Tragsatec",
+    "categoria": "Profesional",
+    "intereses_list": [
+      "Conservación",
+      "Corología",
+      "Vegetación",
+      "Etnobotánica"
+    ],
+    "intereses_key": [
+      "conservacion",
+      "corologia",
+      "vegetacion",
+      "etnobotanica"
+    ],
+    "enlace": "",
+    "fotoGit": null
   }
 ]
